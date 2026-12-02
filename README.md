@@ -1,10 +1,10 @@
 # Western Japan in ten days
 
-A single-page travel plan: a train-map style route, the two hotels, and a day-by-day timeline with a photo after each stop.
+A single-page travel plan: a train-map style route, the two hotels, and a day-by-day timeline with pro tips and a photo after each stop, December weather and travel tips.
 
 Contents
 - index.html - the page
-- images/ - 52 photos (WebP, 1000 x 750), from Wikimedia Commons; credits and licences are listed at the bottom of the page
+- images/ - 52 photos (WebP, 800 x 600) plus share.jpg, the link-preview picture, from Wikimedia Commons; credits and licences are listed at the bottom of the page
 
 No personal names, travel dates, booking numbers or flight numbers are included.
 
