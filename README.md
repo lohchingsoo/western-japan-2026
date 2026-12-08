@@ -4,7 +4,7 @@ A single-page travel plan: a train-map style route, the two hotels, and a day-by
 
 Contents
 - index.html - the page
-- images/ - 53 photos (WebP, 800 x 600) plus share.jpg, the link-preview picture, from Wikimedia Commons; credits and licences are listed at the bottom of the page
+- images/ - 52 photos (WebP, 800 x 600) plus share.jpg, the link-preview picture, from Wikimedia Commons; credits and licences are listed at the bottom of the page
 
 No personal names, travel dates, booking numbers or flight numbers are included.
 
